@@ -1222,7 +1222,7 @@ There is **no bastion, no key pair and no ingress rule anywhere** in this stack:
 | Audit | Keystroke-level transcript to S3 **and** CloudWatch, KMS-encrypted, in a bucket the examiner cannot delete from |
 
 Because there is no route out of the VPC, a disk image that executes something while
-being examined **cannot reach the internet**. That property comes from the route table
+being examined **cannot reach the Internet**. That property comes from the route table
 rather than from a firewall rule, which is why adding a NAT gateway to this VPC would
 quietly remove it.
 
@@ -1340,7 +1340,7 @@ pip install --no-index --find-links /tmp/wheels <package>   # wheels the same wa
 The workstation can only read the tools bucket, and the bucket refuses any write that
 arrives through the VPC, whoever's credentials are used, so it cannot become a second way
 out. It is versioned and the examiner cannot delete from it, so what was brought in, and
-when, stays on record. Anything that needs the internet at run time (online updates,
+when, stays on record. Anything that needs the Internet at run time (online updates,
 license checks, cloud lookups) will not work here, by design.
 
 The S3 endpoint itself is limited: it reaches this account's buckets, and only reads the
@@ -1495,7 +1495,7 @@ does less.
 - **Single region per deployment.**
 - **No forensic tooling of its own.** §10 gives you an isolated Amazon Linux 2023
   workstation with filesystem tools and nothing else. Examiners bring their own tools
-  in (§10, "Bring tools in"), and FIP has no opinion about which. Tools that need the internet at run time
+  in (§10, "Bring tools in"), and FIP has no opinion about which. Tools that need the Internet at run time
   will not work there.
 - **No automated evidence delivery.** Releasing evidence to the analysis account is a
   deliberate, human-initiated step (§10), not something a case does on its own.
@@ -1509,6 +1509,7 @@ does less.
 |---|---|
 | [../cdk/RECOVERY.md](../cdk/RECOVERY.md) | Teardown and rebuild, including what cannot be undone |
 | [../cdk/README.md](../cdk/README.md) | Developer notes for the CDK app |
+| [README.md](README.md) | Map of the other documents: install, user guide, configuration, reference, architecture, operations, security |
 | [architecture/](architecture/README.md) | C4 model of what is built |
 
 ---
