@@ -20,17 +20,39 @@ with a signed chain-of-custody manifest.
 
 FIP never terminates an instance and never deletes a snapshot.
 
+## Who it is for
+
+Security and cloud teams that run workloads on Amazon EC2 and need to contain a suspect
+instance and preserve defensible evidence quickly: the engineer who installs it, the
+responder who runs a case, the examiner who analyzes the evidence (who may be a third
+party), and whoever later has to rely on the record.
+
+## Status
+
+Version 2.0.0. Acquisition, containment, evidence copy and signed manifests, incident
+cases, evidence release and the isolated analysis workstation are built and exercised
+against live instances (Linux and Windows, standalone and in Auto Scaling groups).
+Fleet-scale runs are built but not yet exercised at scale. Memory capture, detonation and
+automatic triggering are not built ([what FIP does not do](docs/MANUAL.md#13-what-fip-does-not-do)).
+
 ## Start here
 
-**[docs/MANUAL.md](docs/MANUAL.md)**: install, run a case, and the full `fip`
-command reference.
+**[docs/INSTALL.md](docs/INSTALL.md)** to install, then
+**[docs/USER-GUIDE.md](docs/USER-GUIDE.md)** for the procedures for your role.
 
-| | |
+| Document | For |
 |---|---|
-| [docs/MANUAL.md](docs/MANUAL.md) | Installation and operations |
-| [cdk/](cdk/README.md) | The stacks and the `fip` CLI |
-| [cdk/RECOVERY.md](cdk/RECOVERY.md) | Teardown and rebuild |
+| [docs/INSTALL.md](docs/INSTALL.md) | From nothing to a verified install |
+| [docs/USER-GUIDE.md](docs/USER-GUIDE.md) | Tasks by role: installer, responder, examiner, reviewer |
+| [docs/MANUAL.md](docs/MANUAL.md) | Installation and operations in full, with the `fip` command reference |
+| [docs/CONFIGURATION.md](docs/CONFIGURATION.md) | Every setting, its default and source |
+| [docs/REFERENCE.md](docs/REFERENCE.md) | Commands, record formats, storage layout, resource names |
+| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Components, data flows, trust boundaries, dependencies |
+| [docs/OPERATIONS.md](docs/OPERATIONS.md) | Build, test, deploy, monitor, back up, recover, maintain |
+| [docs/SECURITY.md](docs/SECURITY.md) | Authentication, data classification, keys, threats |
 | [docs/architecture/](docs/architecture/README.md) | C4 model |
+| [cdk/](cdk/README.md) | The stacks and the `fip` CLI, for changing them |
+| [cdk/RECOVERY.md](cdk/RECOVERY.md) | Teardown and rebuild |
 
 ## Requirements
 

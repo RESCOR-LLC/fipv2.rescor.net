@@ -13,7 +13,9 @@ The stacks and the `fip` command. To install and use FIP, follow
 | `FipAnalysisStack` | Analysis, optional | Isolated VPC and examiner workstation reached by Session Manager, session transcripts, tools and results buckets, `FipExaminerRole` and `FipResultsReader` |
 
 `bin/` holds `fip` and its subcommands; `lambda/member-action/` holds the one Lambda;
-`synth/` holds the committed member template (see its README).
+`synth/` holds the committed member template; `test/` holds the tests. Each has a README.
+`RECOVERY.md` is teardown and rebuild. Operating and maintaining FIP:
+[../docs/OPERATIONS.md](../docs/OPERATIONS.md).
 
 ## Running it
 
